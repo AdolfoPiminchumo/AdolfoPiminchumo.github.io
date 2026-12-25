@@ -467,3 +467,24 @@ h2 { line-height: 1.25; letter-spacing: -.03em; }
 .webinar-note { font-size: .9rem; color: var(--caption-color); margin-bottom: 0; }
 @media(max-width: 1050px) { .winner-grid { grid-template-columns: 1fr; } }
 @media(max-width: 540px) { .pilot-gallery { grid-template-columns: 1fr; } #puentes .impact-grid { gap: 7px; } #puentes .impact-grid strong { font-size: 1.45rem; } #puentes .impact-grid span { font-size: .75rem; } }
+
+
+
+/* SISA CFD software suite */
+.sisa-suite { margin-bottom: 32px; padding: 26px; border: 1px solid var(--border-light); border-radius: 14px; background: var(--bg-container); }
+.sisa-suite > h3 { margin: 0 0 14px; font-size: 1.65rem; letter-spacing: -.02em; }
+.sisa-modules { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin: 24px 0; }
+.sisa-module { min-width: 0; overflow: hidden; border: 1px solid var(--border-light); border-radius: 10px; }
+.sisa-logo-panel { display: flex; align-items: center; justify-content: center; background: #fff; padding: 8px 12px; border-bottom: 1px solid var(--border-light); }
+.sisa-logo-panel img { display: block; width: 100%; height: auto; }
+.sisa-module-copy { padding: 18px; }
+.sisa-module-copy h4 { color: var(--heading-color); font-size: 1.04rem; line-height: 1.4; margin: 0 0 12px; }
+.sisa-module-copy p { font-size: .94rem; margin-bottom: 0; }
+.sisa-status { display: inline-block; margin-bottom: 12px; border: 1px solid var(--border-light); border-radius: 5px; padding: 3px 8px; color: var(--text-primary); background: var(--tab-hover); font-size: .76rem; font-weight: 600; }
+.sisa-methods { font-size: .94rem; }
+.sisa-availability { font-size: .86rem; color: var(--caption-color); margin-bottom: 0; }
+@media (min-width: 801px) and (max-width: 1150px), (max-width: 620px) {
+    .sisa-modules { grid-template-columns: 1fr; }
+    .sisa-logo-panel img { max-width: 320px; }
+}
+@media (max-width: 540px) { .sisa-suite { padding: 20px 16px; } }

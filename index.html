@@ -6,7 +6,7 @@
     <title>Adolfo Piminchumo | Physics Researcher</title>
     <meta name="description" content="Adolfo Piminchumo Sausa — Physics student at Bristol, working on LHCb, Belle II and machine learning for CMS. Founder of Puentes hacia la Ciencia.">
     <link rel="icon" type="image/svg+xml" href="about-figure.svg">
-    <link rel="stylesheet" href="style.css?v=20261009-clickfix">
+    <link rel="stylesheet" href="style.css?v=20261225-sisa">
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to content</a>
@@ -223,6 +223,38 @@
         <!-- SOFTWARE / PROJECTS -->
         <div id="software" class="tab-content" role="tabpanel">
             <h2>Software Projects</h2>
+
+            <section class="sisa-suite" aria-labelledby="sisa-title">
+                <div class="eyebrow">Engineering software · SISA Energy</div>
+                <h3 id="sisa-title">SISA CFD</h3>
+                <p>I created SISA CFD, a suite of computational fluid dynamics tools for SISA Energy. I use the software to study airflow, pollutant removal and heat distribution, and to compare ventilation designs for engineering projects.</p>
+                <div class="sisa-modules">
+                    <article class="sisa-module">
+                        <div class="sisa-logo-panel"><img src="assets/sisa-cfd-ventilation.webp" alt="SISA CFD Ventilation logo" width="720" height="480" loading="lazy" decoding="async"></div>
+                        <div class="sisa-module-copy">
+                            <h4>SISA CFD Ventilation</h4>
+                            <p>Simulates airflow and carbon monoxide (CO) extraction in enclosed spaces, including parking garages. I use it to examine jet-fan arrangements and how CO concentrations change over time.</p>
+                        </div>
+                    </article>
+                    <article class="sisa-module">
+                        <div class="sisa-logo-panel"><img src="assets/sisa-cfd-thermal.webp" alt="SISA CFD Thermal logo" width="720" height="480" loading="lazy" decoding="async"></div>
+                        <div class="sisa-module-copy">
+                            <h4>SISA CFD Thermal</h4>
+                            <p>Models airflow and temperature distribution in industrial buildings, including buoyancy and thermal stratification. I use it to compare supply and extraction layouts and identify areas where heat accumulates.</p>
+                        </div>
+                    </article>
+                    <article class="sisa-module">
+                        <div class="sisa-logo-panel"><img src="assets/sisa-cfd-fire.webp" alt="SISA CFD Fire logo" width="720" height="480" loading="lazy" decoding="async"></div>
+                        <div class="sisa-module-copy">
+                            <h4>SISA CFD Fire</h4>
+                            <span class="sisa-status">In development</span>
+                            <p>A module under development for studying smoke and heat propagation in fire scenarios.</p>
+                        </div>
+                    </article>
+                </div>
+                <p class="sisa-methods"><strong>Development:</strong> Python, three-dimensional flow modelling, numerical simulation and ParaView visualisation.</p>
+                <p class="sisa-availability">Proprietary software developed for use within SISA Energy.</p>
+            </section>
             
             <div class="project-card">
                 <h3>sWeights for Muon PID Calibration (B⁺ → K⁺ J/ψ)</h3>
@@ -472,3 +504,4 @@ buttons.forEach((button, index) => {
 </script>
 </body>
 </html>
+
